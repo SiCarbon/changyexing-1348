@@ -1,0 +1,23 @@
+# 编译产物
+*.rpyc
+*.rpymc
+*.rpyb
+
+# 运行时状态
+game/cache/
+game/saves/
+log.txt
+errors.txt
+traceback.txt
+
+# 字体（版权原因不入库，见 README）
+game/fonts/
+
+# 打包产物
+*.zip
+*.7z
+
+# 工具与临时目录
+_tools/
+.DS_Store
+Thumbs.db

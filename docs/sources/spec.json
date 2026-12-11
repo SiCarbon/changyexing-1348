@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "operations": [
+  {
+   "op": "add",
+   "kind": "footnote",
+   "anchor": {
+    "text": "与设计知识的生产，效果检验留待后续研究。",
+    "position": "after"
+   },
+   "paragraphs": [
+    "本文所称“设计本位研究”，指以真实教育情境中的设计、实施与迭代为对象，产出可迁移的设计原则，而非以控制实验检验单一变量的效果。参见：Design-Based Research Collective. Design-based research: an emerging paradigm for educational inquiry[J]. Educational Researcher, 2003, 32(1): 5-8."
+   ]
+  },
+  {
+   "op": "add",
+   "kind": "footnote",
+   "anchor": {
+    "text": "尼翁进入“抄经室”；其余情形进入“新土”",
+    "position": "after"
+   },
+   "paragraphs": [
+    "判定逻辑在作品脚本中按顺序执行，先命中者生效。信任值初始为 10，史识数为 0 至 46 的累计值，两者均在游戏过程中动态变化。设置顺序判定而非并列判定，是为了保证低信任状态优先收束，避免玩家在人际关系已经破裂的情况下仍进入“重建秩序”一类结局。"
+   ]
+  },
+  {
+   "op": "add",
+   "kind": "footnote",
+   "anchor": {
+    "text": "错在哪里、教材哪一课有依据，然后照样收录",
+    "position": "after"
+   },
+   "paragraphs": [
+    "“照样收录”指答错后仍将该条史识计入图鉴，但在条目上标记“补正”来源。这一设计参考形成性评价的基本主张：评价的功能是改进学习，而非筛选学习者。参见：BLACK P, WILIAM D. Assessment and classroom learning[J]. Assessment in Education, 1998, 5(1): 7-74."
+   ]
+  },
+  {
+   "op": "add",
+   "kind": "footnote",
+   "anchor": {
+    "text": "装，存档写入用户目录，删除游戏不影响存档",
+    "position": "after"
+   },
+   "paragraphs": [
+    "开发环境为 Ren’Py 8.4.1，脚本语言为 Ren’Py Script，图像资源统一为 PNG，字体使用系统微软雅黑并转换为 TTF 以规避 TTC 兼容问题。发行包通过引擎自带的分发工具打包为 Windows 平台绿色版。"
+   ]
+  },
+  {
+   "op": "number",
+   "entries": [
+    {
+     "text": "中华人民共和国教育部. 普通高中历史课程标准（2017年版2020年修订）[S]. 北京: 人民教育出版社, 2020.",
+     "bookmark": "Ref_1"
+    },
+    {
+     "text": "徐蓝. 关于历史学科核心素养的几个问题[J]. 课程·教材·教法, 2017, 37(10): 25-34.",
+     "bookmark": "Ref_2"
+    },
+    {
+     "text": "普通高中历史教材编写组. 普通高中历史教材介绍[EB/OL]. (2019-08-28)[2026-11-30]. https://www.pep.com.cn/xw/zt/hd/zjjywjytbskjc/skgl/201908/t20190828_1944668.html.",
+     "bookmark": "Ref_3"
+    },
+    {
+     "text": "YU Z, YU W H, FAN X, et al. An exploration of computer game-based instruction in the “World History” class in secondary education: a comparative study in China[J]. PLOS ONE, 2014, 9(5): e96865.",
+     "bookmark": "Ref_4"
+    },
+    {
+     "text": "WATSON W R, MONG C J, HARRIS C A. A case study of the in-class use of a video game for teaching high school history[J]. Computers & Education, 2011, 56(2): 466-474.",
+     "bookmark": "Ref_5"
+    },
+    {
+     "text": "TORRECILLA-HERNÁNDEZ J R, SÁNCHEZ-IBÁÑEZ R. Gamificación y competencias de pensamiento histórico: implementación de una unidad didáctica para enseñar la Guerra Fría en Bachillerato[J]. Clío: History and History Teaching, 2022(48): 106-144.",
+     "bookmark": "Ref_6"
+    },
+    {
+     "text": "陈益珍. 沉浸理论视域下历史游戏教学的设计与运用[J]. 亚太教育, 2023(19): 30-33.",
+     "bookmark": "Ref_7"
+    },
+    {
+     "text": "黄肖添. 跨学科视角下的初中历史游戏化教学[J]. 特区教育, 2025(16): 37-39.",
+     "bookmark": "Ref_8"
+    },
+    {
+     "text": "潘庆玉. 导向深度学习的游戏沉浸式教学模式[J]. 当代教育科学, 2009(10): 20-24.",
+     "bookmark": "Ref_9"
+    },
+    {
+     "text": "CAMINGUE J, CARSTENSDOTTIR E, MELCER E F. What is a visual novel?[J]. Proceedings of the ACM on Human-Computer Interaction, 2021, 5(CHI PLAY): 1-18.",
+     "bookmark": "Ref_10"
+    },
+    {
+     "text": "SAITO K. From novels to video games: romantic love and narrative form in Japanese visual novels and romance adventure games[J]. Arts, 2021, 10(3): 42.",
+     "bookmark": "Ref_11"
+    },
+    {
+     "text": "LIU C, ZHAO Z, FENG R. AIGC-enabled digital presentation study of visual novels[J]. E-Learning and Digital Media, 2025, 22(6): 523-533.",
+     "bookmark": "Ref_12"
+    },
+    {
+     "text": "MCCALL J. Gaming the past: using video games to teach secondary history[M]. New York: Routledge, 2011.",
+     "bookmark": "Ref_13"
+    },
+    {
+     "text": "霍华德·加德纳. 智能的结构[M]. 沈致隆, 译. 北京: 中国人民大学出版社, 2008.",
+     "bookmark": "Ref_14"
+    },
+    {
+     "text": "ENDACOTT J L, BROOKS S. An updated theoretical and practical model for promoting historical empathy[J]. Social Studies Research and Practice, 2013, 8(1): 41-58.",
+     "bookmark": "Ref_15"
+    },
+    {
+     "text": "HARNES H. What can empirical research tell us about how to develop students’ historical empathy? A scoping review[J]. History Education Research Journal, 2025, 22(1).",
+     "bookmark": "Ref_16"
+    },
+    {
+     "text": "HUIJGEN T, VAN DE GRIFT W, VAN BOXTEL C. Students’ and teachers’ beliefs about historical empathy in secondary history education[J]. Theory & Research in Social Education, 2020, 48(4).",
+     "bookmark": "Ref_17"
+    }
+   ]
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_1",
+   "anchor": {
+    "text": "确要求“以主题为引领，使课程内容情境化”",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_2",
+   "anchor": {
+    "text": "现出来的关键能力、必备品格与正确价值观”",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_3",
+   "anchor": {
+    "text": "会生活》《文化交流与传播》三册按专题编纂",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_4",
+   "anchor": {
+    "text": "动机均显著更优，且男女生的成绩差异不显著",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_5",
+   "anchor": {
+    "text": "而教师的实施策略是效果能否出现的关键变量",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_6",
+   "anchor": {
+    "text": "史料分析、变化与延续等历史思维技能的感知",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_7",
+   "anchor": {
+    "text": "游戏与历史学科在“叙事”上有天然的契合点",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_8",
+   "anchor": {
+    "text": "强调“主动玩”“持续玩”“有创造力地玩”",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_9",
+   "anchor": {
+    "text": "沉浸式教学模式，为后续实践提供了理论框架",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_10",
+   "anchor": {
+    "text": "心、选择影响分支、多结局收束与有限的交互",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_11",
+   "anchor": {
+    "text": "决策点，而正是这种压缩保证了叙事的完整性",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_12",
+   "anchor": {
+    "text": "智能介入后视觉小说在多模态呈现上的新可能",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_13",
+   "anchor": {
+    "text": "引入中学课堂，并给出了详细的教学设计建议",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_14",
+   "anchor": {
+    "text": "方法、评价、主体各自可以有不同的安排方式",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_10",
+   "anchor": {
+    "text": "括为叙事中心、选择分支、有限交互与多结局",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_11",
+   "anchor": {
+    "text": "事强度，使视觉小说得以接近小说的阅读体验",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_15",
+   "anchor": {
+    "text": "有情境而没有情感，则退化为枯燥的背景介绍",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_16",
+   "anchor": {
+    "text": "主义”（用今天的价值判断古人）是主要障碍",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_17",
+   "anchor": {
+    "text": "生的前提，缺乏知识的情感投入只是自我投射",
+    "occurrence": 1
+   },
+   "superscript": true
+  },
+  {
+   "op": "cite",
+   "bookmark": "Ref_15",
+   "anchor": {
+    "text": "一个人为何在那样的处境中作出那样的选择”",
+    "occurrence": 1
+   },
+   "superscript": true
+  }
+ ]
+}
